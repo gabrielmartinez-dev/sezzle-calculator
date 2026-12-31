@@ -1,2 +1,5 @@
 # Personal configurations
 *.code-workspace
+
+# Coverage
+backend/coverage.out

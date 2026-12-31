@@ -1,0 +1,5 @@
+﻿sezzle-calculator/backend/calculator.go:5:	Calculate		100.0%
+sezzle-calculator/backend/main.go:17:		calculateHandler	100.0%
+sezzle-calculator/backend/main.go:73:		writeJSON		100.0%
+sezzle-calculator/backend/main.go:79:		main			0.0%
+total:						(statements)		92.1%
