@@ -42,7 +42,7 @@
 
 .calculator input:focus,
 .calculator select:focus {
-  outline: 2px solid #2563eb;
+  outline: 2px solid #67038f;
   outline-offset: 2px;
 }
 
